@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">VPW Sniffer</string>
+    <string name="safety_ack">I UNDERSTAND logging is read-only and does not attempt to write or flash.</string>
+</resources>
